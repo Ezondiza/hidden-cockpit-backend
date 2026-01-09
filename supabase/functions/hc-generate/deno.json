@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "file": "supabase/functions/hc-generate/deno.json",
+    "version": "v1.0.0",
+    "project": "The Hidden Cockpit – Aviation Mental Health",
+    "description": "Deno imports"
+  },
+  "imports": {
+    "supabase": "npm:@supabase/supabase-js@2"
+  }
+}
